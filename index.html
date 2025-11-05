@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Automático de Información Hidrológica (SAIH)</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+  html, body { 
+    height: 100%; 
+    width: 100%; 
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    padding: 80px 0 100px 0;
+    line-height: 1.5;
+  }
+
+  .logo {
+    display: block;
+    max-height: 70px;           /* 🔹 límite superior */
+    height: auto;               /* mantiene proporción */
+    width: auto;
+    max-width: 90%;
+    margin-bottom: 5vh;
+  }
+
+  .content {
+    width: min(90%, 900px);
+    padding: 0 1rem;
+  }
+
+  h1 {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    text-align: left;
+    margin-bottom: 1.2rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    word-break: break-word;
+  }
+
+  p {
+    text-align: justify;
+    font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin-bottom: 3rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    table-layout: fixed;
+    word-wrap: break-word;
+  }
+
+  th, td {
+    padding: clamp(8px, 2vw, 15px);
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    text-align: center;
+    vertical-align: middle;
+    overflow-wrap: break-word;
+  }
+
+  th {
+    background-color: rgba(76, 172, 254, 0.9);
+    color: #fff;
+  }
+
+  tr:hover {
+    background-color: rgba(76, 172, 254, 0.2);
+  }
+
+  button {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 80px auto;
+    padding: clamp(10px, 2vw, 15px) clamp(20px, 4vw, 30px);
+    font-size: clamp(0.85rem, 2.5vw, 1rem);
+    border: none;
+    border-radius: 50px;
+    background: rgba(0,242,254,0.8);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+
+  button:hover {
+    background: rgba(76,172,254,0.8);
+    transform: translateY(-3px);
+  }
+
+  footer {
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    font-size: clamp(0.75rem, 2vw, 0.9rem);
+    text-align: center;
+    padding: 15px 10px;
+    position: relative;
+    word-break: break-word;
+  }
+
+  @media (max-width: 500px) {
+    table {
+      display: block;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    th, td {
+      min-width: 120px;
+    }
+    .logo {
+      max-height: 50px;          /* 🔹 más pequeño en móvil */
+      margin-bottom: 3vh;
+    }
+  }
+
+  @media (min-width: 1600px) {
+    body { padding: 100px 0 120px 0; }
+    .content { max-width: 1100px; }
+    .logo { max-height: 80px; }  /* 🔹 en pantallas grandes, un poco más alto */
+  }
+</style>
+
+</head>
+<body>
+
+  <img src="navarra.png" alt="Gobierno de Navarra" class="logo">
+
+  <div class="content">
+    <h1>Sistema Automático de Información Hidrológica (SAIH)</h1>
+    
+    <p>
+      El SAIH es un sistema de información encargado de captar, transmitir en tiempo real, procesar y presentar datos que describen el estado hidrológico a lo largo de la red fluvial y de los dispositivos de control que en ellas se ubican. Los datos se actualizan cada 10 minutos y permiten conocer el nivel de agua actualizado.
+    </p>
+
+    <table>
+      <tr><th>Campo</th><th>Valor</th></tr>
+      <tr><td>Título</td><td>Sistema Automático de Información Hidrológica (SAIH)</td></tr>
+      <tr><td>Palabras clave</td><td>Agua, Hidrología</td></tr>
+      <tr><td>Variable monitorizada</td><td>Nivel de agua (m)</td></tr>
+      <tr><td>Número de sensores</td><td>12</td></tr>
+      <tr><td>Frecuencia de actualización</td><td>Cada 10 minutos</td></tr>
+      <tr><td>Cobertura geográfica</td><td>Comunidad Foral de Navarra</td></tr>
+      <tr><td>Departamento</td><td>Departamento de Desarrollo Rural y Medio Ambiente</td></tr>
+      <tr><td>Metadatos</td><td>https://datosabiertos.navarra.es/es/dataset/sistema-autom-tico-de-informaci-n-hidrol-gica-saih-</td></tr>
+      <tr><td>Contacto</td><td>cambioclimatico@navarra.es</td></tr>
+    </table>
+
+    <button onclick="window.location.href='dashboard.html'">Ver Datos en Tiempo Real</button>
+  </div>
+
+  <footer>
+    &copy; 2025 Departamento de Desarrollo Rural y Medio Ambiente | Comunidad Foral de Navarra
+  </footer>
+
+</body>
+</html>
